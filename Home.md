@@ -21,6 +21,6 @@ Welcome to the RubyScratch wiki!
     require 'scrit'
 
     game = Itchy.new
-    game.sprites["ball"] = Sprite.new(game)
-    game.sprites["ball"].switch_costume_to('costume1')
+    game.sprites["cat"] = Sprite.new(game)
+    game.sprites["cat"].switch_costume_to('costume1')
     game.green_flag
