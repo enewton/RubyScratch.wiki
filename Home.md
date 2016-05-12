@@ -1,4 +1,6 @@
-Welcome to the RubyScratch wiki!
+Welcome to the RubyScratch wiki
+
+For now learn by example. This is very early days and will change!!!
 
 # Examples
 ## 1a Empty Stage
