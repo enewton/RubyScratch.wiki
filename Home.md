@@ -23,6 +23,6 @@ For now learn by example. This is very early days and will change!!!
     require 'scrit'
 
     game = Itchy.new
-    game.sprites["cat"] = Sprite.new(game)
-    game.sprites["cat"].switch_costume_to('costume1')
+    game.sprites["cat"] = Sprite.new(:costumes => ['costume1', 'costume2'])
+    game.sprites["cat"].switch_costume_to('costume2')
     game.green_flag
