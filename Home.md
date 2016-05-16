@@ -26,3 +26,21 @@ For now learn by example. This is very early days and will change!!!
     game.sprites["cat"] = Sprite.new(:costumes => ['costume1', 'costume2'])
     game.sprites["cat"].switch_costume_to('costume2')
     game.green_flag
+
+## 3 Spinning
+
+    require 'scrit'
+
+    class Scratchy < Sprite
+      def init
+        @costumes = ['costume1', 'costume2']
+      end
+  
+      def script
+        turn_left(1)
+      end
+    end
+
+    game = Itchy.new
+    game.sprites["cat"] = Scratchy.new()
+    game.green_flag
